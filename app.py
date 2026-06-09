@@ -4,7 +4,7 @@ from PIL import Image
 import numpy as np
 
 st.set_page_config(page_title="稳定OCR工具", page_icon="📷")
-st.title("📷 稳定上线 OCR 图片文字识别（EasyOCR）")
+st.title("📷 图片文字识别（EasyOCR）")
 
 st.write("上传图片，识别中英文文字")
 
