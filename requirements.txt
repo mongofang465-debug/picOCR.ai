@@ -1,6 +1,5 @@
 streamlit
-paddleocr
-paddlepaddle==2.6.1 -f https://paddlepaddle.org.cn/whl/mkl/stable.html
+easyocr
 opencv-python
 pillow
 numpy
